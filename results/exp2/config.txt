@@ -1,0 +1,14 @@
+Experiment Time: 2025-08-14 05:21:15
+Mode: test
+Model: results/exp1/model.pkl
+==================================================
+Test Configuration:
+  model_path: None
+  num_seconds: 10000
+  delta_time: 5
+  sumo_seed: 42
+  gui_delay: 1000
+  single_agent: False
+  min_green: 10
+  max_green: 50
+  yellow_time: 2
